@@ -1,4 +1,4 @@
-# CROA-Attack
+# CROA
 
 **CROA: Cross-Representation Optimal Alignment for Fine-Grained Targeted Transfer Attacks on MLLMs**
 
@@ -13,7 +13,7 @@ How often do different vision-language models describe an image as a specific, u
 | Three commercial models | 51.0% | 47.7% |
 | Three open-source models | 92.0% | 85.0% |
 
-**共同第一作者工作**　我参与研究多模态模型的图像描述在不同模型之间会出现哪些共同错误。我们用同一批图像对分别评测两组模型。表中数字衡量生成描述与指定目标的匹配情况，适用范围限于文中的模型、图像和判定规则。
+The averages compare the same image pairs across two groups. They measure how often captions match the specified target under the paper’s scoring rule. For a breakdown by model, see [the evaluation notes](https://chenwudao.github.io/en/blog/croa-evaluation/).
 
 CROA is a vision-only targeted transfer attack. Perturbations are optimized on frozen surrogate encoders and then applied, with no victim queries, to black-box multimodal LLMs. Contrastive CLIP features and self-supervised DINOv2 features are aligned to an attacker-chosen target image by global cosine matching and clustered local optimal transport, with source repulsion and multi-crop normalized momentum.
 
@@ -177,7 +177,7 @@ For work based on this repository, cite the manuscript and record the commit you
   title     = {CROA: Cross-Representation Optimal Alignment for Fine-Grained Targeted Transfer Attacks on MLLMs},
   author    = {Chen, Junxi and He, Max and Zhang, Jiahao and Zhao, Xiaoli and Pang, Jinyi and Li, Zuyi and Wu, Yilin},
   howpublished = {Research manuscript and accompanying code},
-  url       = {https://github.com/chenwudao/CROA}
+  url       = {https://github.com/chenwudao/CROAttack}
 }
 ```
 
